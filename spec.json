@@ -1,0 +1,9 @@
+{
+  "repo": "dahahe1/no-im-not-a-human",
+  "tagPrefix": "s",
+  "sources": [ { "github": "mynamescrax/gamesforaetheris", "ref": "fa24e546ede6fac5991d6c69df55f825c81b4e98", "dir": "ninah", "exclude": ["^index[.]html$"] } ],
+  "add": { "index.html": "index.html" },
+  "patch": { "index.html": [ ["'https://cdn.jsdelivr.net/gh/mynamescrax/gamesforaetheris@fa24e546ede6fac5991d6c69df55f825c81b4e98/ninah/'", "document.baseURI.replace(/[^/]*$/, '')"] ] },
+  "pages": ["index.html"],
+  "home": ["^[^/]+[.]js$"]
+}
